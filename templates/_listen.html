@@ -1,0 +1,15 @@
+{# Spotify / Apple Podcast / YouTube row. Expects `links` and `size` ("lg" or "xl"). #}
+<div class="listen-grid">
+  <a class="listen-item" href="{{ links.spotify }}" target="_blank" rel="noopener">
+    <h3>Spotify</h3>
+    <i class="fab fa-spotify listen-icon listen-{{ size }}" aria-hidden="true"></i>
+  </a>
+  <a class="listen-item" href="{{ links.apple }}" target="_blank" rel="noopener">
+    <h3>Apple Podcast</h3>
+    <i class="fab fa-apple listen-icon listen-{{ size }}" aria-hidden="true"></i>
+  </a>
+  <a class="listen-item" href="{{ links.youtube }}" target="_blank" rel="noopener">
+    <h3>Youtube</h3>
+    <i class="fab fa-youtube listen-icon listen-{{ size }}" aria-hidden="true"></i>
+  </a>
+</div>

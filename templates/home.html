@@ -1,0 +1,146 @@
+{% extends "base.html" %}
+{% block body_class %}home{% endblock %}
+{% block content %}
+<span id="top"></span>
+
+<!-- HERO -->
+<section class="hero curve-top curve-bottom" style="background-image:url('{{ root }}{{ site.hero.background }}')">
+  <div class="hero-inner">
+    <h1 class="sr-only">{{ site.title }}</h1>
+    <img class="hero-logo" src="{{ root }}{{ site.hero.logo }}" alt="Hacking Founders" width="436" height="140">
+    <h2 class="hero-heading">{{ site.hero.heading }}</h2>
+    <p class="hero-text">{{ site.hero.text }}</p>
+    <a class="hero-scroll" href="#about" aria-label="Scroll down">
+      <img src="{{ root }}uploads/2022/11/arrow-scroll-down.svg" alt="" width="70" height="70">
+    </a>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro" id="about">
+  <div class="container">
+    <h2 class="intro-heading reveal">{{ site.intro_heading }}</h2>
+  </div>
+</section>
+
+<!-- HOSTS -->
+<section class="hosts bg-navy curve-top curve-bottom">
+  <div class="container">
+    <h2 class="section-title color-white reveal">{{ site.hosts_heading }}</h2>
+    <div class="grid-3">
+      {% for h in site.hosts %}
+      <div class="host-card reveal">
+        <img class="host-photo" src="{{ root }}{{ h.photo }}" alt="{{ h.name }}" width="176" height="176" loading="lazy">
+        <h3 class="host-name">{{ h.name }}</h3>
+        <div class="host-text">
+          {% for line in h.lines %}<p>{{ line }}</p>{% endfor %}
+        </div>
+        <a class="host-link" href="{{ h.link }}" target="_blank" rel="noopener" aria-label="{{ h.name }}">
+          <i class="{{ 'fas fa-robot' if h.icon == 'robot' else 'fab fa-linkedin' }}" aria-hidden="true"></i>
+        </a>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- WHY TUNE IN -->
+<section class="why">
+  <div class="container">
+    <h2 class="section-title color-navy reveal">{{ site.why_heading }}</h2>
+    {% for w in site.why %}
+    <div class="why-item reveal">
+      <h3>{{ w.title }}</h3>
+      <p>{{ w.text }}</p>
+    </div>
+    {% endfor %}
+    <img class="why-image" src="{{ root }}{{ site.why_image }}" alt="Podcast hosts and the AI Roulette robot recording around a table" width="940" height="600" loading="lazy">
+  </div>
+</section>
+
+<!-- LISTEN + LATEST EPISODES -->
+<section class="listen bg-cyan curve-top curve-bottom" id="latest-episodes">
+  <div class="container">
+    <h2 class="section-title color-navy reveal">{{ site.listen_heading }}</h2>
+    {% with links = site.show_listen, size = "lg" %}{% include "_listen.html" %}{% endwith %}
+
+    <h2 class="section-title color-navy latest-title reveal">{{ site.latest_heading }}</h2>
+    <div class="carousel" data-autoplay="5000">
+      <div class="carousel-track">
+        {% for ep in latest %}
+        <a class="carousel-slide{% if loop.first %} is-active{% endif %}" href="{{ root }}{{ ep.url }}" aria-label="{{ ep.title }}">
+          <img src="{{ root }}{{ ep.thumbnail }}" alt="{{ ep.title }}" width="940" height="529" {% if not loop.first %}loading="lazy"{% endif %}>
+          <span class="slide-overlay"><span class="slide-title">{{ ep.title }}</span></span>
+        </a>
+        {% endfor %}
+      </div>
+      <button class="carousel-arrow prev" type="button" aria-label="Previous episode"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+      <button class="carousel-arrow next" type="button" aria-label="Next episode"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+      <div class="carousel-dots" role="tablist">
+        {% for ep in latest %}<button type="button" class="dot{% if loop.first %} is-active{% endif %}" aria-label="Show episode {{ loop.index }}"></button>{% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPORTERS -->
+<section class="supporters">
+  <div class="container">
+    <h2 class="section-title color-navy reveal">{{ site.supporters_heading }}</h2>
+    <div class="grid-3">
+      {% for s in site.supporters %}
+      <div class="flip-card" tabindex="0">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="{{ root }}{{ s.logo }}" alt="{{ s.name }}" style="width:{{ s.logo_width }}px" loading="lazy">
+          </div>
+          <div class="flip-back">
+            <h3>{{ s.name }}</h3>
+            <p>{{ s.text }}</p>
+            <a class="btn-magenta" href="{{ s.link }}" target="_blank" rel="noopener">Learn more</a>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact bg-navy curve-top curve-bottom" id="contact">
+  <div class="container narrow">
+    <h2 class="section-title color-white reveal">{{ site.contact.heading }}</h2>
+    <p class="contact-text reveal">{{ site.contact.text }}</p>
+    <form class="contact-form" id="contact-form" method="post"
+          action="https://api.web3forms.com/submit"
+          data-access-key="{{ site.web3forms_access_key }}" data-email="{{ site.email }}">
+      <input type="hidden" name="subject" value="Contact form Hacking Founders">
+      <input type="hidden" name="from_name" value="Hacking Founders website">
+      <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off">
+      <div class="form-row">
+        <label class="sr-only" for="cf-name">Full Name</label>
+        <input id="cf-name" type="text" name="name" placeholder="Full Name" required>
+        <label class="sr-only" for="cf-email">Email</label>
+        <input id="cf-email" type="email" name="email" placeholder="Email" required>
+      </div>
+      <div class="form-row half">
+        <label class="sr-only" for="cf-reason">Reason</label>
+        <div class="select-wrap">
+          <select id="cf-reason" name="reason">
+            <option value="">Please choose a reason for disturbing our inner peace</option>
+            {% for r in site.contact.reasons %}<option>{{ r }}</option>{% endfor %}
+          </select>
+        </div>
+      </div>
+      <label class="sr-only" for="cf-message">Message</label>
+      <textarea id="cf-message" name="message" rows="4" placeholder="Tell us a bit more..."></textarea>
+      <label class="consent">
+        <input type="checkbox" name="consent" value="Accepted terms" required>
+        I have read and accept the <a href="{{ root }}terms-and-conditions/" target="_blank">terms &amp; conditions</a>
+      </label>
+      <div class="submit-wrap"><button type="submit" class="btn-send">Send</button></div>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+{% endblock %}

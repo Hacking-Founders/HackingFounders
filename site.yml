@@ -1,0 +1,100 @@
+# Hacking Founders website settings.
+# Edit the text here and the site updates on the next build.
+
+title: Hacking Founders Podcast
+tagline: Unlocking the Secrets of Leadership and Innovation
+description: >-
+  Join Tamara Medina, Rodo H Orellana, and an AI dude as they take you deep into the minds of
+  visionary founders, unveiling the strategies, insights, and untold stories that drive extraordinary success.
+# Full address of the live site (used for share previews and the sitemap). No slash at the end.
+url: https://www.hackingfounders.com
+language: en-GB
+email: info@hackingfounders.com
+favicon: uploads/2024/11/cropped-hf-avatar@2x.png
+
+# Google Analytics 4 measurement ID copied from the WordPress site. Leave empty to switch off.
+google_analytics_id: G-H2F4S283WV
+
+# Contact form. Get a free access key at https://web3forms.com (enter info@hackingfounders.com).
+# Until a key is pasted here, the form opens the visitor's email app instead.
+web3forms_access_key: ""
+
+show_listen:
+  spotify: https://open.spotify.com/show/48spsOuRgqP67j4icuN43j
+  apple: https://podcasts.apple.com/us/podcast/hacking-founders/id1804532486
+  youtube: https://www.youtube.com/@HackingFounders
+
+hero:
+  background: uploads/2024/11/topimage.jpg
+  logo: uploads/2024/11/hackingfounders-logo-no-bg.svg
+  heading: Unlocking the Secrets of Leadership and Innovation
+  text: >-
+    Join Tamara Medina, Rodo H Orellana, and an AI dude as they take you deep into the minds of
+    visionary founders, unveiling the strategies, insights, and untold stories that drive extraordinary success.
+
+intro_heading: Transforming Experiences into Insights
+
+hosts_heading: Meet the Hackers
+hosts:
+  - name: Tamara Medina
+    photo: uploads/2024/11/tanara-avatar-3.png
+    lines: ["20+ years of International Business", "& Leadership"]
+    link: https://www.linkedin.com/in/tamaramedinasapovalova/
+    icon: linkedin
+  - name: rodo h orellana
+    photo: uploads/2024/11/rodo-design-tech-innovation.png
+    lines: ["20+ years delivering Design, Tech and Innovation"]
+    link: https://www.linkedin.com/in/rodohorellana/
+    icon: linkedin
+  - name: AI Roulette
+    photo: uploads/2024/11/ai-roulette.png
+    lines: ["O years of experience in creating compromising questions"]
+    link: https://roulette.hackingfounders.com/
+    icon: robot
+
+why_heading: Why tune in?
+why:
+  - title: Gain insider knowledge from innovative leaders
+    text: Our guests share their hard-won secrets and actionable strategies you won't find anywhere else.
+  - title: Practical takeaways in each episode
+    text: Whether you're a budding entrepreneur or an established leader, you'll find invaluable lessons to help you innovate and lead effectively.
+  - title: "We have a secret weapon: the AI SPICY ROULETTE!"
+    text: Guests will have to play our roulette that will ask AI-generated challenging questions. It's going to be fun!
+why_image: uploads/2024/11/podcast-recording-session.jpg
+
+listen_heading: Listen us on
+latest_heading: Latest Episodes
+latest_count: 20
+
+supporters_heading: Proudly supported by
+supporters:
+  - name: HB & Partners
+    logo: uploads/2025/01/LOGO-HByP-Circular-Black.png
+    logo_width: 100
+    text: Providing tailored entrée solutions for companies seeking to expand internationally into the UK, EU, and Latin American markets.
+    link: https://harringtonblue.co.uk/
+  - name: Sapovalova Solutions
+    logo: uploads/2024/12/sapovalova-logo.png
+    logo_width: 100
+    text: Unlocking leadership potential to drive transformative global business growth.
+    link: https://www.kafeconproposito.com/sapovalovasolutions
+  - name: Rocketvan Solutions
+    logo: uploads/2024/12/rocketvan-logo-office.svg
+    logo_width: 260
+    text: The design and development team with bases in London and Barcelona delivering the next generation of SaaS and Web Apps.
+    link: https://rocketvan.io
+
+contact:
+  heading: Reach Out
+  text: Use the following form to send us any suggestion, opinion, death thread, or simply you want to say hi.
+  reasons:
+    - I have a suggestion
+    - I want to attend as an interviewee
+    - Potential collaboration
+    - Other matter
+    - I just want to say hi ❤️
+
+footer:
+  logo: uploads/2024/11/hackingfounders-logo-no-bg.svg
+  credit_text: Rocketvan
+  credit_link: https://rocketvan.io

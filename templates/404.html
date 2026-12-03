@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block body_class %}simple-page{% endblock %}
+{% block content %}
+<span id="top"></span>
+<header class="page-header">
+  <div class="container page-header-inner">
+    <div class="page-header-titles"><h1>Page not found</h1></div>
+  </div>
+</header>
+<main class="text-page not-found">
+  <div class="container">
+    <p>This page took a wrong turn somewhere. Head back to the <a href="{{ site.url }}/">home page</a> to find the latest episodes.</p>
+  </div>
+</main>
+{% endblock %}

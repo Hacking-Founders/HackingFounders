@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block body_class %}single-episode{% endblock %}
+{% block head_extra %}
+  <script type="application/ld+json">{{ schema | safe }}</script>
+{% endblock %}
+{% block content %}
+<span id="top"></span>
+<header class="page-header">
+  <div class="container page-header-inner">
+    <div class="page-header-titles">
+      <h1>{{ ep.title }}</h1>
+      {% if ep.subtitle %}<p class="page-subtitle">{{ ep.subtitle }}</p>{% endif %}
+    </div>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ root }}">Home</a> / <a href="{{ root }}#latest-episodes">Podcast</a>
+      <span class="crumb-current">/ {{ ep.title }}</span>
+    </nav>
+  </div>
+</header>
+
+<main class="episode">
+  <div class="container">
+    <img class="episode-cover" src="{{ root }}{{ ep.cover }}" alt="{{ ep.title }}" width="940" height="529">
+    <div class="episode-body">
+      {{ ep.body | safe }}
+    </div>
+  </div>
+</main>
+
+<section class="listen bg-cyan curve-top curve-bottom">
+  <div class="container">
+    <h2 class="section-title color-navy">Listen this episode on</h2>
+    {% with links = ep.listen, size = "xl" %}{% include "_listen.html" %}{% endwith %}
+  </div>
+</section>
+
+<section class="more-episodes">
+  <div class="container">
+    <h2 class="section-title color-navy">More Episodes</h2>
+    <div class="more-grid">
+      {% for m in more %}
+      <a class="more-item" href="{{ root }}{{ m.url }}" aria-label="{{ m.title }}">
+        <img src="{{ root }}{{ m.thumbnail }}" alt="{{ m.title }}" width="313" height="176" loading="lazy">
+        <span class="slide-overlay"></span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

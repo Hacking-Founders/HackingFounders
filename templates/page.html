@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block body_class %}simple-page{% endblock %}
+{% block content %}
+<span id="top"></span>
+<header class="page-header">
+  <div class="container page-header-inner">
+    <div class="page-header-titles">
+      <h1>{{ pg.title }}</h1>
+    </div>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ root }}">Home</a> <span class="crumb-current">/ {{ pg.title }}</span>
+    </nav>
+  </div>
+</header>
+<main class="text-page">
+  <div class="container">
+    {{ pg.body | safe }}
+  </div>
+</main>
+{% endblock %}
