@@ -55,12 +55,24 @@ p { margin: 0 0 1em; }
   left: 0; right: 0;
   height: var(--wave-h);
   background-repeat: no-repeat;
-  background-size: 100% 100%;
+  /* cover + center, as on the WordPress theme: stretching to 100% 100% leaves bands of
+     section colour above and below the curve, because the SVG keeps its proportions */
+  background-size: cover;
+  background-position: center;
   pointer-events: none;
   z-index: 2;
 }
-.curve-top::before { top: -1px; background-image: url("../../uploads/2023/05/white-oval-cover-top.svg"); }
-.curve-bottom::after { bottom: -1px; background-image: url("../../uploads/2023/05/white-oval-cover-bottom.svg"); }
+.curve-top::before { top: 0; background-image: url("../../uploads/2023/05/white-oval-cover-top.svg"); }
+.curve-bottom::after { bottom: 0; background-image: url("../../uploads/2023/05/white-oval-cover-bottom.svg"); }
+
+/* Hero: thin curve at the top and the oval at its natural proportions at the bottom */
+.hero.curve-top::before, .hero.curve-bottom::after { height: 100%; }
+.hero.curve-top::before {
+  background-image: url("../../uploads/2023/05/Vector-2.svg");
+  background-size: 100% auto;
+  background-position: 50% 0;
+}
+.hero.curve-bottom::after { background-size: contain; background-position: 50% 100%; }
 
 /* Scroll reveal */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform .8s ease; }
@@ -74,6 +86,8 @@ p { margin: 0 0 1em; }
   background-color: var(--navy);
   background-size: cover;
   background-position: center;
+  /* navy tint over the photo, like the multiply layer on the WordPress slider */
+  background-blend-mode: multiply;
   display: flex;
   align-items: center;
   justify-content: center;
