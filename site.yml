@@ -9,13 +9,13 @@ description: >-
 # Full address of the live site (used for share previews and the sitemap). No slash at the end.
 url: https://www.hackingfounders.com
 language: en-GB
-email: info@hackingfounders.com
+email: hackingfounders@gmail.com
 favicon: uploads/2024/11/cropped-hf-avatar@2x.png
 
 # Google Analytics 4 measurement ID copied from the WordPress site. Leave empty to switch off.
 google_analytics_id: G-H2F4S283WV
 
-# Contact form. Get a free access key at https://web3forms.com (enter info@hackingfounders.com).
+# Contact form. Get a free access key at https://web3forms.com (enter hackingfounders@gmail.com).
 # Until a key is pasted here, the form opens the visitor's email app instead.
 web3forms_access_key: ""
 

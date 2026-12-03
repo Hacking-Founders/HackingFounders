@@ -98,11 +98,11 @@ Give Tamara the preview link and stop here. The steps below change the live site
 
 ## 8. Contact form key (Tamara does this, about 2 minutes)
 
-1. Go to https://web3forms.com, enter info@hackingfounders.com, and copy the access key from the email.
+1. Go to https://web3forms.com, enter hackingfounders@gmail.com, and copy the access key from the email.
 2. Paste it into `site.yml` at `web3forms_access_key: "..."`.
 3. Commit and push. Then send a test message from the preview and confirm it arrives.
 
-Until the key is added the form still works: it opens the visitor's own email app addressed to info@hackingfounders.com.
+Until the key is added the form still works: it opens the visitor's own email app addressed to hackingfounders@gmail.com.
 
 ## 9. Switch the domain (**ASK FIRST**, do only when Tamara says go)
 
