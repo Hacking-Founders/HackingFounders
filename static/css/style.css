@@ -116,6 +116,44 @@ p { margin: 0 0 1em; }
 .hero-scroll img { width: 70px; height: 70px; }
 @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(8px); } }
 
+/* ---------- HERO CALL TO ACTION ---------- */
+.hero-text { margin-bottom: 32px; }
+.hero-cta { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-bottom: 40px; }
+.hero-cta-label {
+  font-size: 13px; font-weight: 700; letter-spacing: 3px; color: var(--cyan);
+  border: 1px solid rgba(67, 215, 255, .6); border-radius: 999px; padding: 4px 14px;
+}
+.btn-cta {
+  display: inline-block; background: var(--pink); color: #fff; font-family: var(--body-font);
+  font-weight: 700; font-size: 18px; padding: 16px 30px; border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(240, 99, 137, .35); transition: background .2s, transform .2s, color .2s;
+}
+.btn-cta:hover { background: #fff; color: var(--navy); opacity: 1; transform: translateY(-2px); }
+.hero-cta-secondary { color: #fff; font-weight: 600; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
+.hero-cta-secondary:hover { color: var(--cyan); opacity: 1; }
+
+/* ---------- AI EDGE REPORT ---------- */
+.ai-report { padding: 90px 0 70px; }
+.ai-report-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 50px; align-items: center; }
+.ai-report-image img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 18px 40px rgba(9, 39, 104, .25); }
+.ai-report-eyebrow { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: 3px; color: var(--pink); margin-bottom: 10px; }
+.ai-report-heading { font-family: var(--heading-font); font-size: 40px; line-height: 1.15; font-weight: 700; color: var(--navy); margin-bottom: 12px; }
+.ai-report-sub { font-size: 20px; line-height: 1.4; font-weight: 600; color: var(--magenta); margin-bottom: 16px; }
+.ai-report-text { font-size: 17px; line-height: 1.6; font-weight: 500; color: var(--grey); margin-bottom: 28px; }
+.ai-report-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.btn-outline {
+  display: inline-block; color: var(--navy); border: 2px solid var(--navy); font-weight: 700; font-size: 16px;
+  padding: 14px 26px; border-radius: 999px; transition: background .2s, color .2s;
+}
+.btn-outline:hover { background: var(--navy); color: #fff; opacity: 1; }
+@media (max-width: 800px) {
+  .ai-report { padding: 60px 0 40px; }
+  .ai-report-grid { grid-template-columns: 1fr; gap: 30px; }
+  .ai-report-image { max-width: 380px; margin: 0 auto; }
+  .ai-report-heading { font-size: 30px; }
+  .btn-cta { font-size: 15px; padding: 14px 20px; }
+}
+
 /* ---------- INTRO ---------- */
 .intro { padding: 200px 0 240px; text-align: center; }
 .intro-heading {

@@ -31,6 +31,29 @@ hero:
   text: >-
     Join Tamara Medina, Rodo H Orellana, and an AI dude as they take you deep into the minds of
     visionary founders, unveiling the strategies, insights, and untold stories that drive extraordinary success.
+  # Call to action under the hero text. Delete this block to hide it.
+  cta:
+    label: "NEW · FREE REPORT"
+    button: Take the free AI Readiness Assessment
+    link: https://aireport.hackingfounders.com/#assessment
+    secondary: Read The Agency AI Edge Report
+    secondary_link: https://aireport.hackingfounders.com/
+
+# The Agency AI Edge Report section, shown right under the hero. Delete this block to hide it.
+ai_report:
+  eyebrow: "NEW · FREE REPORT"
+  heading: The Agency AI Edge Report
+  subheading: Why the agencies that own their AI will own the next decade.
+  text: >-
+    Built from Season 1 of Hacking Founders, in partnership with Agentic Dojo. Spencer Gallagher, Russ Shaw CBE,
+    Ken Valledy, Nathan Lomax and Jamie Woodbridge share what separates agencies that rent AI from the ones that own it.
+    Read it free, then take the 8-question readiness audit to see where your agency stands.
+  image: uploads/2026/12/ai-edge-report-cover.jpg
+  image_alt: "The Agency AI Edge Report: You're not behind on AI. You're renting it."
+  button: Read the report
+  link: https://aireport.hackingfounders.com/
+  secondary: Take the assessment
+  secondary_link: https://aireport.hackingfounders.com/#assessment
 
 intro_heading: Transforming Experiences into Insights
 

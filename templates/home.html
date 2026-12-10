@@ -10,11 +10,39 @@
     <img class="hero-logo" src="{{ root }}{{ site.hero.logo }}" alt="Hacking Founders" width="436" height="140">
     <h2 class="hero-heading">{{ site.hero.heading }}</h2>
     <p class="hero-text">{{ site.hero.text }}</p>
+    {% if site.hero.cta %}
+    <div class="hero-cta">
+      <span class="hero-cta-label">{{ site.hero.cta.label }}</span>
+      <a class="btn-cta" href="{{ site.hero.cta.link }}" target="_blank" rel="noopener">{{ site.hero.cta.button }}&nbsp;<span aria-hidden="true">&rarr;</span></a>
+      {% if site.hero.cta.secondary %}<a class="hero-cta-secondary" href="{{ site.hero.cta.secondary_link }}" target="_blank" rel="noopener">{{ site.hero.cta.secondary }}</a>{% endif %}
+    </div>
+    {% endif %}
     <a class="hero-scroll" href="#about" aria-label="Scroll down">
       <img src="{{ root }}uploads/2022/11/arrow-scroll-down.svg" alt="" width="70" height="70">
     </a>
   </div>
 </section>
+
+{% if site.ai_report %}{% set r = site.ai_report %}
+<!-- AI EDGE REPORT -->
+<section class="ai-report" id="ai-report">
+  <div class="container ai-report-grid">
+    <a class="ai-report-image reveal" href="{{ r.link }}" target="_blank" rel="noopener">
+      <img src="{{ root }}{{ r.image }}" alt="{{ r.image_alt }}" width="803" height="900" loading="lazy">
+    </a>
+    <div class="ai-report-body reveal">
+      <span class="ai-report-eyebrow">{{ r.eyebrow }}</span>
+      <h2 class="ai-report-heading">{{ r.heading }}</h2>
+      <p class="ai-report-sub">{{ r.subheading }}</p>
+      <p class="ai-report-text">{{ r.text }}</p>
+      <div class="ai-report-actions">
+        <a class="btn-cta" href="{{ r.link }}" target="_blank" rel="noopener">{{ r.button }}&nbsp;<span aria-hidden="true">&rarr;</span></a>
+        <a class="btn-outline" href="{{ r.secondary_link }}" target="_blank" rel="noopener">{{ r.secondary }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
 
 <!-- INTRO -->
 <section class="intro" id="about">
