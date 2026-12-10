@@ -95,7 +95,7 @@
         .then(function (res) {
           if (res.success) {
             status.classList.add('ok');
-            status.textContent = 'Your message was sent successfully. Thanks.';
+            status.textContent = 'Thanks! Your message has been sent successfully. We will be in touch shortly.';
             form.reset();
           } else { throw new Error(res.message || 'failed'); }
         })
