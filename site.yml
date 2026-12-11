@@ -31,13 +31,10 @@ hero:
   text: >-
     Join Tamara Medina, Rodo H Orellana, and an AI dude as they take you deep into the minds of
     visionary founders, unveiling the strategies, insights, and untold stories that drive extraordinary success.
-  # Call to action under the hero text. Delete this block to hide it.
+  # Single call to action under the hero text.
   cta:
-    label: "NEW · FREE REPORT"
-    button: Take the free AI Readiness Assessment
-    link: https://aireport.hackingfounders.com/#assessment
-    secondary: Read The Agency AI Edge Report
-    secondary_link: https://aireport.hackingfounders.com/
+    button: Read the AI Edge Report
+    link: "#ai-report"
 
 # The Agency AI Edge Report section, shown right under the hero. Delete this block to hide it.
 ai_report:
@@ -52,8 +49,6 @@ ai_report:
   image_alt: "The Agency AI Edge Report: You're not behind on AI. You're renting it."
   button: Read the report
   link: https://aireport.hackingfounders.com/
-  secondary: Take the assessment
-  secondary_link: https://aireport.hackingfounders.com/#assessment
 
 intro_heading: Transforming Experiences into Insights
 
@@ -91,11 +86,11 @@ latest_count: 20
 
 supporters_heading: Proudly supported by
 supporters:
-  - name: HB & Partners
-    logo: uploads/2025/01/LOGO-HByP-Circular-Black.png
-    logo_width: 100
-    text: Providing tailored entrée solutions for companies seeking to expand internationally into the UK, EU, and Latin American markets.
-    link: https://harringtonblue.co.uk/
+  - name: Agentic Dojo
+    logo: uploads/2026/12/agentic-dojo-logo.svg
+    logo_width: 220
+    text: Helping agency leaders turn scattered AI habits into a clear plan, real workflows, and measurable results.
+    link: https://agenticdojo.ai/
   - name: Sapovalova Solutions
     logo: uploads/2024/12/sapovalova-logo.png
     logo_width: 100
